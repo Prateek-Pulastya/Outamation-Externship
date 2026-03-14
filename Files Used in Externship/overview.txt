@@ -1,0 +1,49 @@
+Outamation is transforming how businesses handle documents, data, and workflows — and chances are, you’ve already benefitted from automation without even realizing it.
+Why? Outamation builds AI-powered document intelligence, workflow automation, and chatbots that companies rely on to process contracts, medical records, loan files, and customer requests. Instead of wasting hours on repetitive tasks, businesses save time, reduce errors, and focus on what actually drives growth.
+Your mission: help Outamation push the limits of AI-powered document intelligence by making messy, complex documents readable, searchable, and useful.
+Over this externship, you’ll work through projects that stack your skills like tracks on an album.
+🎯 Project Themes:
+Project 1: Exploring the challenges of mortgage “blob” files and mapping key document types
+Project 2: Preprocessing scanned documents with Python to improve OCR accuracy
+Project 3: Extracting structured fields (like borrower name, salary, loan amount) from messy PDFs
+Project 4: Comparing OCR engines and evaluating trade-offs in speed, accuracy, and formatting
+Project 5: Building your first Retrieval-Augmented Generation (RAG) pipeline with Gemini or GPT
+Project 6: Experimenting with advanced RAG techniques and open-source models like Mistral
+Project 7: Splitting, classifying, and routing blob files into the right extraction workflows
+Project 8: Creating a user-friendly search interface with Gradio or Streamlit
+Project 9: Integrating and testing your full AI-powered document intelligence system
+
+
+resume points:
+Built modular, Al-powered pipelines to process 200+ page mortgage blob files-combining OCR (Tesseract, PaddleOCR), PDF parsing (PyMuPDF), and RAG techniques for intelligent data extraction, classification, and search.
+
+Developed a document retrieval system using Llamalndex and Retrieval-Augmented Generation (RAG), optimized for multi-document mortgage blobs. Enhanced precision through chunk tuning, metadata filtering, and evaluation of open-source LLMs like Mistral and Phi-2.
+
+Conducted end-to-end evaluation of the document intelligence system on 200+ page mortgage blobs-benchmarking OCR accuracy, RAG retrieval quality, and routing performance. Delivered a technical report outlining model trade-offs, optimization strategies, final deployment recommendations, and built a UI for demo purposes.
+
+
+Demonstrates your ability to design automation solutions using AI, a critical skill for roles in AI engineering, machine learning, and intelligent workflow development.
+
+Shows your experience applying advanced AI techniques like Retrieval-Augmented Generation (RAG) to solve real-world data challenges—highly valued in AI research, NLP, and tech innovation roles.
+
+Highlights your ability to translate complex technical work into actionable insights and recommendations—essential for roles involving AI consulting, solution design, or technology strategy.
+
+Quick House Rules
+
+(Following these keeps the externship running smoothly for you and future externs)
+Think of these as the ground rules we all agree to, so everyone can have a great experience and our partners keep coming back year after year.
+They’re not here to dull your shine — just to make sure we protect the trust we’ve built with companies like Leap.
+By following them, you’re helping make this program the kind of opportunity future-you will be proud you were part of.
+Do:
+✅ Follow the suggested pacing to stay on track and meet deadlines.
+✅ Join company meetings and Program Manager check-ins.
+✅ Use Slack or your Program Manager for all questions and updates.
+✅ Submit work that meets the quality standards outlined in the training modules.
+✅ Follow the official guidance when posting about or showcasing your externship, including how it’s listed on your resume and LinkedIn.
+Don’t:
+🚫 Contact company executives, managers, or other employees directly unless invited through official channels.
+🚫 Ask company representatives for jobs, internships, or referrals.
+🚫 Send unsolicited emails, messages, or connection requests to anyone at the host company.
+🚫 Misrepresent your role — you are an extern hosted by Extern, Inc. in partnership with the company, NOT an intern or employee.
+🚫 List the company as your employer on LinkedIn or your résumé (follow the instructions provided in training).
+🚫 Share confidential project information, data, or deliverables outside approved channels.
